@@ -16,7 +16,7 @@ if errorlevel 1 (
 :: ── Install / upgrade all dependencies ──────────────────────────────────────
 echo [1/4] Installing dependencies...
 python -m pip install --upgrade pip --quiet
-python -m pip install Pillow numpy scipy opencv-python-headless pyinstaller --quiet
+python -m pip install Pillow numpy scipy opencv-python pyinstaller --quiet
 if errorlevel 1 (
     echo ERROR: pip install failed.
     pause & exit /b 1

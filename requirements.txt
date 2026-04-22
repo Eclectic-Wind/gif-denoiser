@@ -4,4 +4,4 @@ numpy>=1.20
 
 # Optional — unlocks better denoising filters
 # scipy          # enables true median filter (faster + larger radii)
-# opencv-python-headless  # enables bilateral filter (best for cel-shading)
+# opencv-python  # enables bilateral filter (best for cel-shading)
