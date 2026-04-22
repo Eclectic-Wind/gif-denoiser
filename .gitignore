@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test/output GIFs (don't commit large assets)
+*_denoised.gif
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Generated icon (reproducible via create_icon.py)
+icon.ico
