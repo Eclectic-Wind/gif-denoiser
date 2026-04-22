@@ -35,4 +35,7 @@ dist/
 *.spec
 
 # Generated icon (reproducible via create_icon.py)
-icon.ico
+# icon.ico  ← intentionally tracked
+
+# Icon generator script (internal tooling, not needed by end users)
+create_icon.py
